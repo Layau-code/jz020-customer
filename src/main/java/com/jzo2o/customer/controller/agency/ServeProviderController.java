@@ -25,6 +25,12 @@ public class ServeProviderController {
     @Resource
     private IServeProviderService serveProviderService;
 
+    @PostMapping("/institution/resetPassword")
+    @ApiOperation("机构重置密码接口")
+    public void institutionResetPassword(@RequestBody InstitutionResetPasswordReqDTO institutionResetPasswordReqDTO) {
+        serveProviderService.resetPassword(institutionResetPasswordReqDTO);
+    }
+
 
 
     @GetMapping("/currentUserInfo")

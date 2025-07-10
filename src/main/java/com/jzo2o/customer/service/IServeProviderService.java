@@ -121,4 +121,8 @@ public interface IServeProviderService extends IService<ServeProvider> {
      * @return
      */
     CertificationStatusDTO getCertificationStatus(Integer userType, Long providerId);
+
+    void registerInstitution(InstitutionRegisterReqDTO institutionRegisterReqDTO);
+
+    void resetPassword(InstitutionResetPasswordReqDTO institutionResetPasswordReqDTO);
 }
