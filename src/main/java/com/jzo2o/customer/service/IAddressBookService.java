@@ -7,6 +7,7 @@ import com.jzo2o.customer.model.dto.request.AddressBookPageQueryReqDTO;
 import com.jzo2o.customer.model.dto.request.AddressBookUpsertReqDTO;
 import com.baomidou.mybatisplus.extension.service.IService;
 
+import javax.validation.constraints.NotNull;
 import java.util.List;
 
 /**
@@ -27,4 +28,15 @@ public interface IAddressBookService extends IService<AddressBook> {
      * @return 地址编码
      */
     List<AddressBookResDTO> getByUserIdAndCity(Long userId, String cityCode);
+
+    void add(AddressBookUpsertReqDTO addressBookUpsertReqDTO);
+     PageResult<AddressBookResDTO> page(AddressBookPageQueryReqDTO addressBookPageQueryReqDTO);
+
+    void setDefault(Long userId, Long id, Integer flag);
+
+
+    void update(Long id, AddressBookUpsertReqDTO addressBookUpsertReqDTO);
+
+
+    AddressBookResDTO getDefaultAddress(Long userId);
 }

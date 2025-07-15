@@ -1,5 +1,6 @@
 package com.jzo2o.customer.mapper;
 
+import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import com.jzo2o.customer.model.domain.AddressBook;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
@@ -12,5 +13,6 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  * @since 2023-07-06
  */
 public interface AddressBookMapper extends BaseMapper<AddressBook> {
+
 
 }
