@@ -30,7 +30,7 @@ public class WorkerCertificationAuditController {
         return workerCertificationAuditService.pageQuery(workerCertificationAuditPageQueryReqDTO);
     }
 
-    @PutMapping("/audit/{id}")
+     @PutMapping("/audit/{id}")
     @ApiOperation("审核服务人员认证信息")
     @ApiImplicitParams({
             @ApiImplicitParam(name = "id", value = "认证申请id", required = true, dataTypeClass = Long.class)
